@@ -1,0 +1,9 @@
+# Local configuration with API key and runtime logs
+config.json
+ghostclip.log
+
+# Build outputs
+*.exe
+*.dll
+*.test
+*.out
