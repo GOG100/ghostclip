@@ -1,9 +1,17 @@
 # Local configuration with API key and runtime logs
 config.json
 ghostclip.log
+.env
+.env.*
+*.key
+*.pem
 
 # Build outputs
 *.exe
 *.dll
 *.test
 *.out
+
+# OS metadata
+.DS_Store
+Thumbs.db
