@@ -31,6 +31,7 @@ A lightweight, dependency-free Go background utility for Windows that sends your
 ## Installation (Windows)
 
 Install into a private directory under your user profile (for example `%USERPROFILE%\Apps\GhostClip`), not a shared multi-user folder.
+**Make sure you have Go. You can download from here https://go.dev/dl/**
 
 1. **Clone the repository and create your local config**:
 
