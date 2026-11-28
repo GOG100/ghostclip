@@ -35,7 +35,7 @@ Install into a private directory under your user profile (for example `%USERPROF
 1. **Clone the repository and create your local config**:
 
    ```bat
-   git clone <your-repo-url>
+   git clone https://github.com/GOG100/ghostclip.git
    cd ghostclip
    copy config.example.json config.json
    ```
