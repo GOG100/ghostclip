@@ -1,0 +1,33 @@
+{
+  "base_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
+  "api_key": "",
+  "model": "gemini-3.5-flash-lite",
+  "model_fallbacks": ["gemini-3.5-flash"],
+  "max_input_chars": 8000,
+  "timeout_seconds": 60,
+  "led_key": ["numlock", "capslock", "scrolllock"],
+  "led_path": "",
+  "popup": {
+    "enabled": true,
+    "auto_show": true,
+    "toggle_hotkey": "shift+alt+p",
+    "width": 520,
+    "max_height": 360,
+    "font_size": 12,
+    "error_seconds": 3
+  },
+  "hotkeys": {
+    "ctrl+alt+a": {
+      "name": "Answer / Solve",
+      "system_prompt": "Answer the user's selected question or problem directly and concisely. Output only the answer: no preamble, no restating the question, no markdown wrappers, no conversational filler."
+    },
+    "ctrl+alt+t": {
+      "name": "Translate",
+      "system_prompt": "Translate the user's text: if it is Hebrew, translate it into natural, fluent English; if it is English, translate it into natural, fluent Hebrew. Return only the translated text, with no explanations, notes, or quotation marks."
+    },
+    "ctrl+alt+b": {
+      "name": "Code / Command",
+      "system_prompt": "Return only the raw, directly executable shell command(s) or code that fulfil the user's request. Do not use backticks or markdown fences, and do not add explanations or comments unless they are part of the code itself."
+    }
+  }
+}
